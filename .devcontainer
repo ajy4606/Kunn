@@ -1,0 +1,13 @@
+{
+  "name": "Kunn Project Container",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "workspaceFolder": "/workspaces/kunnProject",
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspaces/kunnProject,type=bind"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint"]
+    }
+  }
+}
